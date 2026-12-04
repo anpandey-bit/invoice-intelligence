@@ -1,0 +1,6 @@
+streamlit
+pandas
+pymupdf
+pytesseract
+pillow
+python-dotenv
